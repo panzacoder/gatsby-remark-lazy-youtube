@@ -1,0 +1,10 @@
+{
+  "name": "gatsby-remark-lazy-youtube",
+  "version": "1.0.0",
+  "description": "Gatsby plugin for transformer remark that finds youtube links and replaces them with lazy loaded iframes.",
+  "main": "index.js",
+  "repository": "git@github.com:panzacoder/gatsby-remark-lazy-youtube.git",
+  "author": "Jake Hebert <jacobshebert@gmail.com>",
+  "license": "MIT",
+  "private": false
+}
